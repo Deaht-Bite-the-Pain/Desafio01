@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi Perfil</string>
+
+    <!-- Pantalla de Bienvenida -->
+    <string name="welcome_title">Bienvenido a Mi Perfil</string>
+    <string name="welcome_subtitle">Completa tu información personal en unos pocos pasos</string>
+    <string name="btn_iniciar">Iniciar</string>
+
+    <!-- Pantalla de Registro -->
+    <string name="titulo_registro">Registro de Perfil</string>
+    <string name="hint_nombre">Nombres y apellidos</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Número de teléfono</string>
+    <string name="hint_fecha">Fecha de nacimiento (dd/mm/aaaa)</string>
+    <string name="hint_direccion">Dirección de residencia</string>
+    <string name="btn_tomar_foto">Tomar Foto</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="camara_estado_inicial">Aún no se ha solicitado el permiso de cámara</string>
+    <string name="camara_concedida">Permiso de cámara concedido</string>
+    <string name="camara_denegada">No se puede acceder a la cámara</string>
+
+    <!-- Validaciones -->
+    <string name="error_campos_vacios">Debes completar todos los campos</string>
+    <string name="error_correo">Correo electrónico no válido</string>
+    <string name="error_telefono">Teléfono no válido (solo números, 8 a 15 dígitos)</string>
+    <string name="error_fecha">Fecha no válida, usa el formato dd/mm/aaaa</string>
+
+    <!-- Pantalla de Resumen -->
+    <string name="titulo_resumen">Perfil Guardado</string>
+    <string name="resumen_nombre">Nombre: %1$s</string>
+    <string name="resumen_correo">Correo: %1$s</string>
+    <string name="resumen_telefono">Teléfono: %1$s</string>
+    <string name="resumen_fecha">Fecha de nacimiento: %1$s</string>
+    <string name="resumen_direccion">Dirección: %1$s</string>
+    <string name="resumen_camara">Estado de la cámara: %1$s</string>
+    <string name="btn_regresar_inicio">Regresar al inicio</string>
+    <string name="btn_nuevo_perfil">Nuevo perfil</string>
+</resources>
